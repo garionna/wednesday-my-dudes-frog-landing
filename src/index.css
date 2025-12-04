@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  @apply bg-slate-950 text-slate-50 font-body;
+}
+
+body {
+  @apply antialiased;
+}
+
+.frog-gradient {
+  background: radial-gradient(circle at top, #22c55e 0, #0f172a 45%, #020617 100%);
+}
+
+.section-padding {
+  @apply py-16 md:py-24;
+}
+
+.section-container {
+  @apply max-w-6xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.badge {
+  @apply inline-flex items-center gap-2 rounded-full border border-emerald-400/40 bg-emerald-500/10 px-4 py-1 text-xs font-semibold tracking-wide uppercase text-emerald-200;
+}
+
+.glass {
+  @apply bg-slate-900/70 backdrop-blur-xl border border-slate-700/70 shadow-frog-soft;
+}
+
+.card {
+  @apply glass rounded-3xl p-6 sm:p-8;
+}
+
+.pill-link {
+  @apply inline-flex items-center gap-2 rounded-full border border-frog-lime/60 bg-frog-lime/10 px-6 py-3 text-sm font-semibold text-frog-lime transition hover:bg-frog-lime/20 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-emerald-400/20;
+}
+
+
